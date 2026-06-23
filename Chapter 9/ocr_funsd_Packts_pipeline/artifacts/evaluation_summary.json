@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-03-27T16:45:46.362469",
+  "pipeline_type": "baseline_trocr_gliner",
+  "part_1": {
+    "understanding": {
+      "model_name": "urchade/gliner_medium-v2.1",
+      "train_samples": 10,
+      "test_samples": 10,
+      "labels": [
+        "question",
+        "answer",
+        "header"
+      ]
+    },
+    "training_eval": {
+      "span_accuracy": 0.0,
+      "label_consistency": 0.0,
+      "labeled_precision": 0.0,
+      "labeled_recall": 0.0,
+      "labeled_f1": 0.0,
+      "unlabeled_precision": 0.0,
+      "unlabeled_recall": 0.0,
+      "unlabeled_f1": 0.0
+    },
+    "boundary_analysis": {
+      "boundary_errors": 0,
+      "missed_entities": 578,
+      "spurious_entities": 0,
+      "label_confusion": {}
+    },
+    "downstream": {
+      "clean_document_success_rate": 0.0,
+      "clean_automation_success_rate": 0.0
+    },
+    "latency": {
+      "avg_latency_ms": 1589.863989999867,
+      "throughput_docs_per_sec": 0.6289846215084622
+    }
+  },
+  "part_2": {
+    "understanding": {
+      "model_name": "microsoft/trocr-base-printed",
+      "test_samples": 10
+    },
+    "training_eval": {
+      "avg_cer": 0.9927947144193834,
+      "avg_wer": 0.9995515695067265,
+      "exact_match_rate": 0.0,
+      "avg_latency_ms": 1589.863989999867,
+      "throughput_docs_per_sec": 0.6289846215084622
+    },
+    "latency": {
+      "avg_latency_ms": 1589.863989999867,
+      "throughput_docs_per_sec": 0.6289846215084622
+    },
+    "automation": {
+      "ocr_exact_match_rate": 0.0,
+      "end_to_end_clean_success": 0.0
+    }
+  }
+}

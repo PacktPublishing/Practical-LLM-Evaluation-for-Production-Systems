@@ -1,0 +1,899 @@
+{
+  "train_ocr_results": [
+    {
+      "sample_id": "0",
+      "split": "train",
+      "latency_ms": 1368.0811999984144,
+      "metrics": {
+        "cer": 0.9989539748953975,
+        "wer": 0.993103448275862,
+        "exact_match": false
+      },
+      "text": ":"
+    },
+    {
+      "sample_id": "1",
+      "split": "train",
+      "latency_ms": 982.1163999986311,
+      "metrics": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "***"
+    },
+    {
+      "sample_id": "2",
+      "split": "train",
+      "latency_ms": 1353.6233000013453,
+      "metrics": {
+        "cer": 0.9971098265895953,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "WWWWWW"
+    },
+    {
+      "sample_id": "3",
+      "split": "train",
+      "latency_ms": 1834.0430000025663,
+      "metrics": {
+        "cer": 0.9994047619047619,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "WWWWWWWWWWWW"
+    },
+    {
+      "sample_id": "4",
+      "split": "train",
+      "latency_ms": 1000.1730999974825,
+      "metrics": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "***"
+    },
+    {
+      "sample_id": "5",
+      "split": "train",
+      "latency_ms": 1333.0445999999938,
+      "metrics": {
+        "cer": 0.9917965545529123,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "IT SUMMARY"
+    },
+    {
+      "sample_id": "6",
+      "split": "train",
+      "latency_ms": 1170.4328000014357,
+      "metrics": {
+        "cer": 0.9979367262723521,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "(RM)"
+    },
+    {
+      "sample_id": "7",
+      "split": "train",
+      "latency_ms": 1437.6754999975674,
+      "metrics": {
+        "cer": 0.9867788461538461,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "ITEM SUMMARY"
+    },
+    {
+      "sample_id": "8",
+      "split": "train",
+      "latency_ms": 1191.5337000027648,
+      "metrics": {
+        "cer": 0.9911167512690355,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "CASH ***"
+    },
+    {
+      "sample_id": "9",
+      "split": "train",
+      "latency_ms": 1523.9562000024307,
+      "metrics": {
+        "cer": 0.986468200270636,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "ITEMER SUMM"
+    }
+  ],
+  "test_ocr_results": [
+    {
+      "sample_id": "0",
+      "split": "test",
+      "latency_ms": 1019.6075000021665,
+      "metrics": {
+        "cer": 0.9962825278810409,
+        "wer": 0.9955156950672646,
+        "exact_match": false
+      },
+      "text": "IT RM"
+    },
+    {
+      "sample_id": "1",
+      "split": "test",
+      "latency_ms": 1313.3500999974785,
+      "metrics": {
+        "cer": 0.9916167664670659,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": ": : : :"
+    },
+    {
+      "sample_id": "2",
+      "split": "test",
+      "latency_ms": 3754.423799997312,
+      "metrics": {
+        "cer": 0.9797297297297297,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "- [TAXP STOP LOP LPUW IDEM @ 6% ***"
+    },
+    {
+      "sample_id": "3",
+      "split": "test",
+      "latency_ms": 973.591399997531,
+      "metrics": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "***"
+    },
+    {
+      "sample_id": "4",
+      "split": "test",
+      "latency_ms": 1173.3889000024647,
+      "metrics": {
+        "cer": 0.9910044977511244,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "CHANGE"
+    },
+    {
+      "sample_id": "5",
+      "split": "test",
+      "latency_ms": 1434.3401000005542,
+      "metrics": {
+        "cer": 0.9991645781119465,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": ":"
+    },
+    {
+      "sample_id": "6",
+      "split": "test",
+      "latency_ms": 2832.71650000097,
+      "metrics": {
+        "cer": 0.9801071155317521,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": ": HIGHIER HIGHIN POINTMENT:54"
+    },
+    {
+      "sample_id": "7",
+      "split": "test",
+      "latency_ms": 888.5448000000906,
+      "metrics": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "***"
+    },
+    {
+      "sample_id": "8",
+      "split": "test",
+      "latency_ms": 902.7707000022929,
+      "metrics": {
+        "cer": 0.9984276729559748,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": ":"
+    },
+    {
+      "sample_id": "9",
+      "split": "test",
+      "latency_ms": 1605.90609999781,
+      "metrics": {
+        "cer": 0.9916142557651991,
+        "wer": 1.0,
+        "exact_match": false
+      },
+      "text": "WWW.WW.WW"
+    }
+  ],
+  "train_ner_results": [
+    {
+      "sample_id": "0",
+      "split": "train",
+      "latency_ms": 1368.0811999984144,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 20
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 20
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 20,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": ":",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "1",
+      "split": "train",
+      "latency_ms": 982.1163999986311,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 95
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 95
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 95,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "***",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "2",
+      "split": "train",
+      "latency_ms": 1353.6233000013453,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 27
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 27
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 27,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "WWWWWW",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "3",
+      "split": "train",
+      "latency_ms": 1834.0430000025663,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 157
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 157
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 157,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "WWWWWWWWWWWW",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "4",
+      "split": "train",
+      "latency_ms": 1000.1730999974825,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 28
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 28
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 28,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "***",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "5",
+      "split": "train",
+      "latency_ms": 1333.0445999999938,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 36
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 36
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 36,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "IT SUMMARY",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "6",
+      "split": "train",
+      "latency_ms": 1170.4328000014357,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 32
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 32
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 32,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "(RM)",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "7",
+      "split": "train",
+      "latency_ms": 1437.6754999975674,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 69
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 69
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 69,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "ITEM SUMMARY",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "8",
+      "split": "train",
+      "latency_ms": 1191.5337000027648,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 44
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 44
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 44,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "CASH ***",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "9",
+      "split": "train",
+      "latency_ms": 1523.9562000024307,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 70
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 70
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 70,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "ITEMER SUMM",
+      "predicted_entities": []
+    }
+  ],
+  "test_ner_results": [
+    {
+      "sample_id": "0",
+      "split": "test",
+      "latency_ms": 1019.6075000021665,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 22
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 22
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 22,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "IT RM",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "1",
+      "split": "test",
+      "latency_ms": 1313.3500999974785,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 53
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 53
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 53,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": ": : : :",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "2",
+      "split": "test",
+      "latency_ms": 3754.423799997312,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 33
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 33
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 33,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "- [TAXP STOP LOP LPUW IDEM @ 6% ***",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "3",
+      "split": "test",
+      "latency_ms": 973.591399997531,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 34
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 34
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 34,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "***",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "4",
+      "split": "test",
+      "latency_ms": 1173.3889000024647,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 38
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 38
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 38,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "CHANGE",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "5",
+      "split": "test",
+      "latency_ms": 1434.3401000005542,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 34
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 34
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 34,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": ":",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "6",
+      "split": "test",
+      "latency_ms": 2832.71650000097,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 64
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 64
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 64,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": ": HIGHIER HIGHIN POINTMENT:54",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "7",
+      "split": "test",
+      "latency_ms": 888.5448000000906,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 99
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 99
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 99,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": "***",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "8",
+      "split": "test",
+      "latency_ms": 902.7707000022929,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 42
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 0,
+          "ground_truth": 42
+        },
+        "boundary_analysis": {
+          "boundary_errors": 0,
+          "missed_entities": 42,
+          "spurious_entities": 0,
+          "label_confusion": {}
+        }
+      },
+      "ocr_text": ":",
+      "predicted_entities": []
+    },
+    {
+      "sample_id": "9",
+      "split": "test",
+      "latency_ms": 1605.90609999781,
+      "metrics": {
+        "span_accuracy": 0.0,
+        "label_consistency": 0.0,
+        "labeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 1,
+          "ground_truth": 18
+        },
+        "unlabeled": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "true_positives": 0,
+          "predicted": 1,
+          "ground_truth": 18
+        },
+        "boundary_analysis": {
+          "boundary_errors": 1,
+          "missed_entities": 17,
+          "spurious_entities": 0,
+          "label_confusion": {
+            "question->header": 1
+          }
+        }
+      },
+      "ocr_text": "WWW.WW.WW",
+      "predicted_entities": [
+        {
+          "text": "WWW",
+          "label": "header",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    }
+  ]
+}
